@@ -22,8 +22,9 @@ $ORIGIN 11.168.192.in-addr.arpa.
 13     IN       PTR     tpe1021ws.linkon.dedyn.io.
 12     IN       PTR     yulinca.linkon.dedyn.io.
 11     IN       PTR     gs724tv4.linkon.dedyn.io.
-5      IN       PTR     kabini.linkon.dedyn.io.
 7      IN       PTR     x86.linkon.dedyn.io.
+5      IN       PTR     kabini.linkon.dedyn.io.
+4      IN       PTR     optiplex.linkon.dedyn.io.
 
 ; aliases
 15     IN       PTR     sw5.linkon.dedyn.io.
