@@ -5,7 +5,7 @@ $TTL 2d
 
 $ORIGIN linkon.dedyn.io.
 @ IN SOA ns1.linkon.dedyn.io. admin.linkon.dedyn.io. (
-		2026081200	; serial number
+		2026120600	; serial number
 		2d        	; refresh =  2 days
 		15m       	; update retry = 15 minutes
 		4w        	; expiry = 4 weeks
