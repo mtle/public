@@ -1,13 +1,36 @@
-# Bitbucket has the 2 keys:
-```
-./ssh/id_ecdsa.pub
-./ssh/id_ed25519.pub
-```
-# Pageant keys are
-```
-ecdsa521-pyr.ppk
-ed25519-pyr.ppk
-```
-## These two keys were generated from ./ssh/id_ecdsa and ./ssh/id_ed25519 private keys.
-Key pass phrase: ```T1gEr```
+# ssh config 
 
+<pre>
+Host x96
+    HostName x86.linkon.dedyn.io
+    User <change me>
+    Port 22
+    PreferredAuthentications publickey
+    IdentityFile ~/.ssh/id_ed25519
+    IdentitiesOnly yes
+
+Host kabini
+    HostName kabini.linkon.dedyn.io
+    User <change me>
+    Port 22
+    PreferredAuthentications publickey
+    IdentityFile ~/.ssh/id_ed25519
+    IdentitiesOnly yes
+
+Host optiplex
+    HostName optiplex.linkon.dedyn.io
+    User <change me>
+    Port 22
+    PreferredAuthentications publickey
+    IdentityFile ~/.ssh/id_ed25519
+    IdentitiesOnly yes
+
+Host fw
+    HostName fw.linkon.dedyn.io
+    User <change me>
+    Port 22
+    PreferredAuthentications publickey
+    IdentityFile ~/.ssh/id_ed25519
+    IdentitiesOnly yes
+
+</pre>
