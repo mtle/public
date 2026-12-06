@@ -15,5 +15,6 @@ $ORIGIN 7.168.192.in-addr.arpa.
 
        IN       NS      x96.linkon.dedyn.io.
 2      IN       PTR     fw.linkon.dedyn.io.
+4      IN       PTR     optiplex.linkon.dedyn.io.
 5      IN       PTR     kabini.linkon.dedyn.io.
 7      IN       PTR     x96.linkon.dedyn.io.
